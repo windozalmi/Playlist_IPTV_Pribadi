@@ -229,7 +229,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://lingkartv.my.id/hls/lingkartv.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA6BYfiq2PIJR7wSvY-Dl_0DRHAYBZxepdWnvSgUxm7g&s=10",TRIBUN NEWS
+#EXTINF:-1 tvg-id="www.tribunnews.com/ajax/latest_video_live/1" tvg-logo="https://asset-1.tribunnews.com/img/logo/tribun/tribunnews_v2.png",Tribunnews.com
 #EXTGRP:Indonesia Channels
 https://d1zhs9dfs6uqpg.cloudfront.net/hls/GYVLPOSF/GYVLPOSF.m3u8
 
