@@ -271,7 +271,7 @@ https://d1zhs9dfs6uqpg.cloudfront.net/hls/IM912493/IM912493.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36&Referer=https://player.twitch.tv/
-http://122.248.43.138:1935/ch16/myStream/playlist.m3u8
+https://euc12.playlist.ttvnw.net/v1/playlist/Co8F3NllVJK9jYELPApOwW3-ljJiqgwxEJiJN8_qNm4cGAZCF5xYUx8Sh_947IrCRs-8BmFF_YKb4no2bduEX96l3CGWVE-bd5ZOPd8123frfEhRWvjZC5E5A_BgtDCgB227pygk3HJ0xOwQOpmXIhou7kssZglRdHLfpQwpjh3KwWOHBfqenl1PfrJBJV671pFlNG2NZ60owmeyn7Y1MJeR7NvssO_vpM0rArBH2pb-7Y0wQyysT4y7embJJ2rwCfLEXQlWUsiLc9PnXAjwkrDwu8m0IAsfrDc70lw1dzTz17wXg6XFGrTQwVhdLaSVuLT4aY8N1pCAramqOkFi3A8gDCtz3muxF6-yJd7ZrmZTtwB2tNrLKpbkTDIDKE-VxXri29Zd9y2EQG4Kfo-3Ia741rGHEMNEQG4M9iaK6Ff_il8rj4W9vCg1fdT6PovI3J2eacnvtq2JuBPEpjGe6TTpGO66js6-i5gs5WICAjcHX0kVGI7CrKdt7hEEnoqhL06PnBUM25F55VDXkJGXrdrD-kns7bU-FW9YGZVGcVp9aNy5PMiinEiDP5kZLs25kiqu3BC0IiqfCnalQYlZvyufVlshZTtXehGovoLVb60duRANjteLNDLIWNc3Wggur4H6LFAdthMZaa6ZCpg6eiT34MMc5tUaiICMV5bwvNJZSqS3tcAQsr-M9gFlL6A1zyUuuAK3CHVGXNOdK6XVjGLN57-MB0Na9_I3dWnDi-mAJqB2PfbDkdu_2-mP7LyV_jo3DOGDkYfePgMhoQ9LskPpoBDN1zT86EEGkn7OiE8exzopkmu-GXgvwAZ-wHraFX1mMbX5B2OSZ6K-m9FCv_bV12JUSSSObJMrD_bUXywMBRoMiIne5T92RWgRWw_eIAEqCWV1LXdlc3QtMjDkEA.m3u8
 
 #EXTINF:-1 tvg-logo="https://kawanua.tv/wp/wp-content/themes/kawanua-tv/assets/img/ktv-color.png" group-title="Local Channels",Kawanua TV
 https://63b2dc7196c38.streamlock.net:1937/KAWANUATV/_definst_/myStream/chunklist_w552982770.m3u8
