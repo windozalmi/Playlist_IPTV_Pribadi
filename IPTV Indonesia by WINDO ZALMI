@@ -446,12 +446,12 @@ https://dsgtq5sngxkde.cloudfront.net/animax/index.m3u8
 
 <=============================================================================================================================================>
 
-EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aniplus_logo.svg/1280px-Aniplus_logo.svg.png?utm_source=id.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",ANIPLUS (indihome)
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aniplus_logo.svg/1280px-Aniplus_logo.svg.png?utm_source=id.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",ANIPLUS (indihome)
 #EXTGRP:Kids Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f2c313fce55344e5a52389741d1f53f8:bae1e47db562b66895beb8fccdf2ad8a
-https://cdnbal1.indihometv.com/atm/DASH/aniplus/manifest.mpd
+http://mytv-extra.com:88/live/0229477349/8104258135/191846.m3u8
 
 #EXTINF:-1 tvg-logo="https://object-streamo.emonaja.com/img/rtv.png",rtv (dens)
 #EXTGRP:Kids Channel
