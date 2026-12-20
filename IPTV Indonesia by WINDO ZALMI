@@ -23,11 +23,12 @@ https://rctiplus.dopaminetv.my.id/rctiplus/mnctv/redirect.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://rctiplus.dopaminetv.my.id/rctiplus/gtv/redirect.m3u8
 
-#EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/iNews.png",iNews (V+)
+#EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://static.rctiplus.id/media/400/files/fta_rcti/Channel_Logo/iNews.png",iNews (R+)
 #EXTGRP:Indonesia Channels
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8
+https://rctiplus.dopaminetv.my.id/rctiplus/inews/redirect.m3u8
 
 
 <=============================================================================================================================================>
