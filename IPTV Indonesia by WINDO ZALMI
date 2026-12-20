@@ -290,10 +290,6 @@ https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
 https://lingkartv.my.id/hls/lingkartv.m3u8
 
-#EXTINF:-1 tvg-id="www.tribunnews.com/ajax/latest_video_live/1" tvg-logo="https://asset-1.tribunnews.com/img/logo/tribun/tribunnews_v2.png",Tribunnews.com
-#EXTGRP:Indonesia Channels
-https://d1zhs9dfs6uqpg.cloudfront.net/hls/CF5CE36X/CF5CE36X.m3u8
-
 EXTINF:-1 tvg-id="PadangTV.id@SD" tvg-logo="https://i.imgur.com/EL2BfxY.png",Padang TV 
 #EXTGRP:Local Channels
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -393,7 +389,15 @@ EXTINF:-1 tvg-id="BioskopIndonesia.id@SD" group-title="Indonesian Entertainment 
 https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/230-Ymlvc2tvcC1pbmRvbmVzaWEtc2N0ZTM1/bioskop-indonesia/live.mpd
 
 
-<=================================== KIDS =========================================>
+<========================================================================================================================================>
+
+
+#EXTINF:-1 tvg-id="www.tribunnews.com/ajax/latest_video_live/1" tvg-logo="https://asset-1.tribunnews.com/img/logo/tribun/tribunnews_v2.png",Tribunnews.com
+#EXTGRP:Indonesia Channels
+https://d1zhs9dfs6uqpg.cloudfront.net/hls/34SXR3AH/34SXR3AH.m3u8
+
+
+<=============================================================== KIDS ===================================================================>
 
 #EXTINF:-1 tvg-id="KidsTV.id" tvg-logo="https://object-streamo.emonaja.com/img/kidstv.png",Kids TV (V+)
 #EXTGRP:Kids Channel
