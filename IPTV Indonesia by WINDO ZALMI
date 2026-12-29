@@ -110,7 +110,7 @@ https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 #https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/chunklist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/cnn/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/cnnindonesia/index.m3u8
 
 #EXTINF:-1 tvg-id="CNBCIndonesia.id" tvg-logo="https://cdn.cnbcindonesia.com/cnbc/images/logo/2026/favicon.png?v=7.1.4",CNBC Indonesia (trial)
 #EXTGRP:Indonesia Channels
@@ -119,7 +119,7 @@ https://dsgtq5sngxkde.cloudfront.net/cnn/index.m3u8
 #https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/chunklist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/cnbc/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/cnbcindonesia/index.m3u8
 
 <=============================================================================================================================================>
 
